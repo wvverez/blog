@@ -1,5 +1,5 @@
 ---
-title: "BabyCorp 1 - WriteUP"
+title: "CTF BabyCorp 1 - WriteUP"
 date: 2026-10-17
 author: "wvverez"
 tags: ["Daemon", "Gitea", "Local File Inclusion", "Reverse Shell"]
