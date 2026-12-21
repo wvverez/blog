@@ -10,7 +10,7 @@ cover:
     relative: false
 ---
 
-Vamos a empezar lanzando trazas `ICMP` con la máquina víctima para comprobar que tenemos conectividad con ella, para ello empleamos `ping`.
+Empezaremos lanzando trazas `ICMP` con la máquina víctima para comprobar que tenemos conectividad con ella, para ello empleamos `ping`.
 
 ```sh
 ❯ ping -c2 192.168.91.226
