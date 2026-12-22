@@ -53,3 +53,24 @@ Si se quiere que use los más comunes pero que solo reporte por pantalla los que
 nmap --top-ports 500 --open <IP>
 ```
 
+Bien si le metieramos de todos los puertos para que nos vaya mostrando por pantalla los puertos que va encontrando podemos usar `-v` de verbose.
+
+```sh
+nmap -p- --open <IP> -v
+```
+
+# Acelerar tiempo de escaneos
+
+Todo esto está muy bien pero siguen siendo escaneos muy lentos, para agilzar este proceso podemos empezar evitando que aplique resolución DNS.
+
+Que lo que hace es traducir nombres de dominio a direcciones IP y viceversa, la resolución DNS es la que nos permite acceder a los sitios web a partir de nombres de dominio. 
+
+```sh
+nmap -p- --open <IP> -v -n # Para que no aplique resolución DNS
+```
+
+Tambien para aplicar temporizado podemos usar -T[0-5] siendo 5 lo más rápido posible.
+
+```sh
+nmap -p- --open <IP> -v -n -T5
+```
