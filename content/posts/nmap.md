@@ -20,7 +20,7 @@ nmap que es abreviatura de Network Mapper, nos permite explorar una red para des
 
 Hoy lo usan administradores de sistemas, auditores y pentesters. Sirve para hacer inventario de una red, detectar servicios que no deberían estar expuestos, comprobar que un firewall funciona como se espera y, en una auditoría, realizar la fase de enumeración, que es la base de todo lo que viene después.
 
-Para mi caso lo haremos con la mía de mi red local.
+para mi caso lo haremos con la mía de mi red local.
 
 ```sh
 route -n
