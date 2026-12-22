@@ -8,7 +8,7 @@ categories: ["Cybersecurity", "Pentesging"]
 
 # Sobre Nmap
 
-`Nmap` es una herramienta que nos permite ver servicios y puertos expuestos esto es fundamental y primordial para la enumeración de sistemas. En total existen 65535 puertos.
+Es una herramienta que nos permite ver servicios y puertos expuestos esto es fundamental y primordial para la enumeración de sistemas. En total existen 65535 puertos.
 
 ```sh
 route -n
@@ -19,3 +19,26 @@ Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
 172.20.10.0     0.0.0.0         255.255.255.240 U     100    0        0 enp0s3
 ```
 
+# Sintaxis para establecer puertos
+
+Una vez tenemos esto podemos partir de una sintaxis sencilla
+
+```sh
+nmap -p1-65535 172.20.10.1
+```
+
+Que de esta forma con el parámetro `-p` lo que le indicamos es el puerto o rango de puertos que queremos que escane.
+
+Si quisieramos que englobe todo el rango de puertos podemos hacer lo siguiente:
+
+```sh
+nmap -p- 172.20.10.1
+```
+
+Con ese parámetro le decimos que englobe todo el rango de puertos y al no especificar nos puede mostrar puertos **abiertos, filtrados o cerrados** hay que diferenciar bastante esto, un puerto abierto pues como el nombre indica significa que está abierto es decir ofreciendo un servicio. 
+
+Muchas veces muchos puertos filtrados son por que la herramienta `nmap` no es capaz de averiguar si se encuentra abierto puede ser por reglas específicas de el firewall o por otros factores.
+
+
+
+A lo mejor en muchos casos no te interesa especificar el rango total de puertos por la lentitud que va a coger el escaneo y te interesa usar un rango entre los más comunes por ejemplo. Para esto puedes englobar un rango o usar el parámetro `--top-ports 500` por ejemplo que lo que hace es escanear los puertos más comunes con la cantidad que le indiques
