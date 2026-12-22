@@ -47,3 +47,9 @@ A lo mejor en muchos casos no te interesa especificar el rango total de puertos 
 nmap --top-ports 500 <IP>
 ```
 
+Si se quiere que use los más comunes pero que solo reporte por pantalla los que se encuentran abiertos podemos usar la flag `--open`.
+
+```sh
+nmap --top-ports 500 --open <IP>
+```
+
