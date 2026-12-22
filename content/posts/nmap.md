@@ -4,6 +4,7 @@ date: 2026-12-22
 author: "wvverez"
 tags: ["nmap", "Escaneo", "Enumeración", "Parámetros"]
 categories: ["Cybersecurity", "Pentesging"]
+---
 
 # Sobre Nmap
 
