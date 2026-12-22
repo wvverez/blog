@@ -14,9 +14,9 @@ Es una herramienta que nos permite ver servicios y puertos expuestos esto es fun
 route -n
 Kernel IP routing table
 Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
-0.0.0.0         172.20.10.1     0.0.0.0         UG    100    0        0 enp0s3
+0.0.0.0         172.20.XX.X     0.0.0.0         UG    100    0        0 enp0s3
 172.17.0.0      0.0.0.0         255.255.0.0     U     0      0        0 docker0
-172.20.10.0     0.0.0.0         255.255.255.240 U     100    0        0 enp0s3
+172.20.XX.X     0.0.0.0         255.255.255.240 U     100    0        0 enp0s3
 ```
 
 # Sintaxis para establecer puertos
@@ -24,7 +24,7 @@ Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
 Una vez tenemos esto podemos partir de una sintaxis sencilla
 
 ```sh
-nmap -p1-65535 172.20.10.1
+nmap -p1-65535 172.20.XX.X
 ```
 
 Que de esta forma con el parámetro `-p` lo que le indicamos es el puerto o rango de puertos que queremos que escane.
@@ -32,7 +32,7 @@ Que de esta forma con el parámetro `-p` lo que le indicamos es el puerto o rang
 Si quisieramos que englobe todo el rango de puertos podemos hacer lo siguiente:
 
 ```sh
-nmap -p- 172.20.10.1
+nmap -p- 172.20.XX.X
 ```
 
 Con ese parámetro le decimos que englobe todo el rango de puertos y al no especificar nos puede mostrar puertos **abiertos, filtrados o cerrados** hay que diferenciar bastante esto, un puerto abierto pues como el nombre indica significa que está abierto es decir ofreciendo un servicio. 
@@ -42,3 +42,8 @@ Muchas veces muchos puertos filtrados son por que la herramienta `nmap` no es ca
 
 
 A lo mejor en muchos casos no te interesa especificar el rango total de puertos por la lentitud que va a coger el escaneo y te interesa usar un rango entre los más comunes por ejemplo. Para esto puedes englobar un rango o usar el parámetro `--top-ports 500` por ejemplo que lo que hace es escanear los puertos más comunes con la cantidad que le indiques
+
+```sh
+nmap --top-ports 500 <IP>
+```
+
