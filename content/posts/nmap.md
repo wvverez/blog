@@ -16,6 +16,10 @@ categories: ["Cybersecurity", "Pentesging"]
 
 Es una herramienta que nos permite ver servicios y puertos expuestos esto es fundamental y primordial para la enumeración de sistemas. En total existen 65535 puertos.
 
+nmap que es abreviatura de Network Mapper, nos permite explorar una red para descubrir qué equipos están conectados, qué puertos tienen expuestos y qué servicios ofrecen. Es, en pocas palabras, una forma de dibujar el mapa de una red.
+
+Hoy lo usan administradores de sistemas, auditores y pentesters. Sirve para hacer inventario de una red, detectar servicios que no deberían estar expuestos, comprobar que un firewall funciona como se espera y, en una auditoría, realizar la fase de enumeración, que es la base de todo lo que viene después.
+
 ```sh
 route -n
 Kernel IP routing table
