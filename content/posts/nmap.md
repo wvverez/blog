@@ -6,6 +6,12 @@ tags: ["nmap", "Escaneo", "Enumeración", "Parámetros"]
 categories: ["Cybersecurity", "Pentesging"]
 ---
 
+# Índice
+
+- [Sobre Nmap](#sobre-nmap)
+- [Sintaxis para establecer puertos](#sintaxis-para-establecer-puertos)
+- [Acelerar tiempo de escaneos](#acelerar-tiempo-de-escaneos)
+
 # Sobre Nmap
 
 Es una herramienta que nos permite ver servicios y puertos expuestos esto es fundamental y primordial para la enumeración de sistemas. En total existen 65535 puertos.
